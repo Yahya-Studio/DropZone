@@ -147,7 +147,7 @@ DropZone/
 ### 1. استنساخ المشروع وتثبيت الحزم
 
 ```bash
-git clone https://github.com/your-username/DropZone.git
+git clone https://github.com/Yahya-Studio/DropZone.git
 cd DropZone
 npm install
 ```
